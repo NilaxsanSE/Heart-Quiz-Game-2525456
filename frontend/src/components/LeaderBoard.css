@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;600;700&display=swap");
+.leaderboard-container {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(115deg, rgb(8, 8, 8),rgb(255, 255, 255),rgb(78, 248, 222));
+  color: white;
+  min-height: 100vh;
+}
+
+.leaderboard-title {
+  font-family: "Orbitron", sans-serif;
+  font-size: 42px;
+  font-weight: 900;
+  margin-bottom: 40px;
+  background: linear-gradient(90deg, #022e3b, #0091ff, #000000);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.podium {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.place {
+  background: #fff;
+  color: #333;
+  border-radius: 20px;
+  padding: 20px 15px;
+  width: 120px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.place:hover {
+  transform: translateY(-8px);
+}
+
+.first {
+  height: 200px;
+  background: linear-gradient(180deg, #ffd700, #fff);
+  font-weight: bold;
+}
+
+.second {
+  height: 160px;
+  background: linear-gradient(180deg, #c0c0c0, #fff);
+}
+
+.third {
+  height: 140px;
+  background: linear-gradient(180deg, #cd7f32, #fff);
+}
+
+.medal {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 10px;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.name {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  color: #111;
+}
+
+.score {
+  font-family: "Rajdhani", sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  color: #333;
+}
+
+
+.leaderboard-list {
+  
+  max-width: 400px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  padding: 15px;
+  backdrop-filter: blur(8px);
+}
+
+.leaderboard-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(115deg, #f8f3f4, #fc94bd);
+  color: #333;
+  margin: 8px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 900;
+  transition: transform 0.2s ease;
+}
+
+.leaderboard-row:hover {
+  transform: scale(1.03);
+}
+
+.rank {
+  font-weight: 900;
+  color: #0599f4;
+}
+
+.player-name {
+  font-family: "Rajdhani", sans-serif;
+  flex: 1;
+}
+
+.player-score {
+  color: #0599f4;
+  font-weight: 900;
+}
+
+.home-btn {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  background: rgba(0, 0, 0, 0.3);
+  font-weight: 400px;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-family: "Orbitron", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.home-btn:hover {
+  background: black;
+  color: white;
+  transform: scale(1.04);
+}

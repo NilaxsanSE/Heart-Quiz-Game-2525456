@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Poppins:wght@400;600&display=swap");
+
+.howto-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #000000, #595759);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: "Outfit", sans-serif;
+  color: #333;
+  position: relative;
+}
+
+.howto-card {
+  background:transparent;
+  border-radius: 25px;
+  padding: 40px;
+  max-width: 700px;
+  /* box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.8s ease-in-out; */
+}
+
+.howto-title {
+  font-family: "Orbitron", sans-serif;
+  font-size: 42px;
+  font-weight: 900;
+  background: linear-gradient(90deg, #fa0182, #fc03cf, #f6ff00);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.howto-intro {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #00e1ff;
+}
+
+.howto-steps {
+  font-family: "Outfit", sans-serif;
+  list-style: decimal;
+  padding-left: 20px;
+  line-height: 1.8;
+  color:rgb(255, 255, 255);
+}
+
+.howto-steps li {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.howto-steps ul {
+  list-style: disc;
+  padding-left: 25px;
+}
+
+.start-btn {
+  display: block;
+  margin: 30px auto 0;
+  background: linear-gradient(90deg, #e63946, #ff7eb3);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 30px;
+  font-size: 20px;
+  cursor: pointer;
+  font-family: "Orbitron", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: 0.3s ease;
+  box-shadow: 0 0 15px rgba(255, 120, 150, 0.6);
+}
+
+.start-btn:hover {
+  color: black;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 1);
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.home-btn {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  background: rgba(0, 0, 0, 0.3);
+  font-weight: 400px;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-family: "Orbitron", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.home-btn:hover {
+  background: black;
+  color: white;
+  transform: scale(1.04);
+}

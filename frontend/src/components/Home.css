@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;600;700&display=swap");
+
+.home-container {
+
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff758c, #86427d,rgb(152, 123, 70));
+  position: relative;
+  color: #333;
+  overflow: hidden;
+}
+
+.top-bar {
+  font-family: "Orbitron", sans-serif;
+  position: absolute;
+  top: 20px;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.left-top{
+  justify-content: space-between;
+  gap: 30px;
+}
+.right-top{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.leaderboard-btn,
+.howtoplay,
+.log-out {
+  font-family: "Orbitron", sans-serif;
+  border: none;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.user-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+.leaderboard-btn:hover,
+.howtoplay:hover,
+.log-out:hover {
+  background: rgba(0, 0, 0, 0.664);
+  color: #fff;
+}
+
+
+.home-card {
+  background: #fff;
+  text-align: center;
+  padding: 50px 40px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 600px;
+  transform: scale(1);
+  transition: transform 0.3s ease;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+
+.home-card h1 {
+  font-family: "Orbitron", sans-serif;
+  font-size: 42px;
+  font-weight: 900;
+  background: linear-gradient(90deg, #080808, #fe388b, #f6ff00);
+  background-clip: text;            
+  -webkit-background-clip: text;    
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  animation: textGlow 3s ease-in-out infinite alternate;
+}
+
+
+
+@keyframes textGlow {
+  0% {
+    text-shadow: 0 0 10px rgba(255, 120, 150, 0.5);
+  }
+  100% {
+    text-shadow: 0 0 25px rgba(239, 109, 109, 0.9);
+  }
+}
+
+
+.subtitle {
+  color: #555;
+  font-family: "Orbitron", sans-serif;
+  font-size: 16px;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+
+.score-section {
+  font-size: 14px;
+  font-family: "Rajdhani", sans-serif;
+  margin-bottom: 20px;
+  color: #330505b0;
+  font-weight: 600;
+}
+
+
+.start-btn {
+  background: linear-gradient(90deg, #e63946, #ff7eb3);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 28px;
+  font-size: 20px;
+  cursor: pointer;
+  font-family: "Orbitron", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: 0.3s ease;
+  box-shadow: 0 0 15px rgba(255, 120, 150, 0.6);
+}
+
+.start-btn:hover {
+  color: black;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 1);
+  transform: scale(1.05);
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

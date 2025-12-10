@@ -1,0 +1,232 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;600;700&display=swap");
+
+.quiz-root {
+  min-height: 100vh;
+  background: linear-gradient(115deg, #75dfff, #8a4343);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  padding: 20px;
+}
+
+
+.quiz-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+
+.quiz-left {
+  text-align: center;
+}
+
+.quiz-emoji {
+  font-size: 120px;
+  animation: bounce 1.5s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.quiz-title {
+  font-family: "Orbitron", sans-serif;
+  font-size: 50px;
+  font-weight: 900;
+  background: linear-gradient(90deg, #f90000, #0d98ee, #2d2222);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 1px;
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+.quiz-subtitle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 12px 25px;
+  border-radius: 12px;
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  font-family: "Orbitron", sans-serif;
+}
+
+
+.quiz-right {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  text-align: center;
+  width: 500px;
+}
+
+.quiz-loading {
+  color: #fff;
+  font-size: 20px;
+}
+
+.quiz-question {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+
+.quiz-answers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quiz-btn {
+  background: #f1f1f1;
+  color: #333;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 15px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.quiz-btn:hover {
+  background: #fc9cb7;
+}
+
+.quiz-btn.correct {
+  background: #0d98ee;
+  color: #fff;
+}
+
+.quiz-btn.wrong {
+  background: #e63946;
+  color: #fff;
+}
+
+
+.quiz-feedback {
+  font-size: 1.1rem;
+  margin-top: 20px;
+  font-weight: 400;
+  padding: 4px;
+  border-radius: 8px;
+  animation: fadeIn 0.5s ease;
+  font-family:"Outfit", sans-serif;
+  background:linear-gradient(120deg,rgb(255, 255, 255),rgb(249, 223, 138));
+}
+
+.correct-text {
+  color: #0d98ee;
+}
+
+.wrong-text {
+  color: #e63946;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.home-btn {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  background: rgba(0, 0, 0, 0.3);
+  font-weight: 400px;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-family: "Orbitron", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.home-btn:hover {
+  background: black;
+  color: white;
+  transform: scale(1.04);
+}
+
+.hud-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.hud-item:hover {
+  transform: scale(1.1);
+}
+
+.hud-score {
+  background: linear-gradient(90deg, #ffbb00, #ff7b00);
+  color: #fff;
+}
+
+.hud-level {
+  background: linear-gradient(90deg, #0d98ee, #0abdc6);
+  color: #fff;
+}
+
+.hud-chances {
+  background: linear-gradient(90deg, #e63946, #c1121f);
+  color: #fff;
+}
+
+
+.quizover-popup {
+  border-radius: 16px !important;
+  font-family: "Orbitron", sans-serif;
+  font-size: 15px;
+  box-shadow: 0 0 20px rgba(255, 140, 0, 0.5);
+}
+
+
+.quizover-title {
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+  letter-spacing: 1px;
+}
+
+
+.quizover-btn {
+  background: linear-gradient(90deg, #ff8c00, #ff4b5c) !important;
+  border: none !important;
+  color: black !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  padding: 8px 16px !important;
+  transition: transform 0.2s ease;
+}
+
+.quizover-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 140, 0, 0.6);
+}
