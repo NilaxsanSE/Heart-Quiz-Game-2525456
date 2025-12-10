@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
 
 export const connectDB = async () => {
-    await mongoose.connect('mongodb+srv://Nilaxsan:nilaxsanuobsep@cluster0.ekifdny.mongodb.net/heart-quiz')
+    await mongoose.connect('Paste Your database Link')
         .then(() => {
             console.log("DB Connected");
         })
